@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-10-01T13:04:50.617Z",
+  "generatedAt": "2026-12-01T13:33:41.416Z",
   "entries": [
     {
       "platform": "YouTube",
-      "count": 7470,
-      "display": "7.5K subscribers",
+      "count": 7770,
+      "display": "7.8K subscribers",
       "metric": "subscribers",
       "source": "Public YouTube channel header",
       "status": "fresh"
@@ -23,7 +23,7 @@
       "display": "4.6K followers",
       "metric": "followers",
       "source": "Public TikTok profile data",
-      "status": "fresh"
+      "status": "retained"
     }
   ],
   "coverage": {
@@ -35,7 +35,8 @@
       "error": "429 https://www.instagram.com/api/v1/users/web_profile_info/?username=tegowalik"
     },
     "TikTok": {
-      "status": "fresh"
+      "status": "retained",
+      "error": "fetch failed"
     }
   }
 }
