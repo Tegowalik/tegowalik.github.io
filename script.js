@@ -6,7 +6,7 @@
 const CONFIG = {
   profile: {
     name: "Tegowalik",
-    pageTitle: "Tegowalik — LEGO engineering in motion",
+    pageTitle: "Tegowalik — LEGO Train Layouts & Automation",
     tagline: "Built. Automated. Crashed.",
     description: "Large indoor and garden railways with automated stations, train elevators, and Powered Up control.",
     primaryUrl: "https://www.youtube.com/@Tegowalik",
