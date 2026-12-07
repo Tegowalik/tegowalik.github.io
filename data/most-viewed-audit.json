@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:33:58.087Z",
+  "generatedAt": "2026-12-07T17:07:57.753Z",
   "policy": "Publicly available platform data is merged with the last verified snapshot; incomplete platform coverage does not block an update.",
   "curatedCandidates": [
     {
@@ -44,7 +44,7 @@
   ],
   "coverage": {
     "YouTube": {
-      "collectedVideos": 69
+      "collectedVideos": 60
     },
     "TikTok": {
       "collectedVideos": 0,
@@ -75,7 +75,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "350 m Track, Large Bridges, Automated Switches & Station",
-        "views": 801819,
+        "views": 802522,
         "image": "assets/photos/popular-youtube-citj504vehi-960.webp",
         "alt": "Thumbnail from the 350 metre LEGO train track setup video",
         "url": "https://www.youtube.com/watch?v=CItJ504veHI",
@@ -86,7 +86,7 @@
         "icon": "youtube",
         "format": "reel",
         "title": "LEGO Train drives on a Gigantic Suspension Bridge",
-        "views": 647281,
+        "views": 647305,
         "image": "assets/photos/popular-youtube-qwwf9u0q5ek-960.webp",
         "alt": "Preview image from LEGO Train drives on a Gigantic Suspension Bridge",
         "url": "https://www.youtube.com/watch?v=QWWF9u0q5Ek",
@@ -121,7 +121,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "15 Trains, 400 m Track & a Multi-Level Suspension Bridge",
-        "views": 421010,
+        "views": 428605,
         "image": "assets/photos/popular-youtube-rmniqbdii-m-960.webp",
         "alt": "Thumbnail from the 15-train and 400-metre track setup video",
         "url": "https://www.youtube.com/watch?v=RmNIQbDIi-M",
@@ -132,7 +132,7 @@
         "icon": "youtube",
         "format": "reel",
         "title": "That Was Not Planned",
-        "views": 362138,
+        "views": 362209,
         "image": "assets/photos/popular-youtube-pyrkogbojpw-960.webp",
         "alt": "Thumbnail from the LEGO train crash short That Was Not Planned",
         "url": "https://www.youtube.com/watch?v=PyRkOgBOJPw",
@@ -154,7 +154,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "400 m Track, Train Elevator, Suspension Bridge & Automation",
-        "views": 235188,
+        "views": 236105,
         "image": "assets/photos/popular-youtube-downk4egv6y-960.webp",
         "alt": "Thumbnail from the 400-metre automated LEGO railway video",
         "url": "https://www.youtube.com/watch?v=dowNK4egV6Y",
@@ -165,7 +165,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "LEGO City Train Crashes #03",
-        "views": 223332,
+        "views": 223950,
         "image": "assets/photos/popular-youtube-2slqxb5egvo-960.webp",
         "alt": "Thumbnail from LEGO City Train Crashes number three",
         "url": "https://www.youtube.com/watch?v=2slQXb5EGVo",
@@ -178,7 +178,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "350 m Track, Large Bridges, Automated Switches & Station",
-        "views": 801819,
+        "views": 802522,
         "image": "assets/photos/popular-youtube-citj504vehi-960.webp",
         "alt": "Thumbnail from the 350 metre LEGO train track setup video",
         "url": "https://www.youtube.com/watch?v=CItJ504veHI",
@@ -200,7 +200,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "15 Trains, 400 m Track & a Multi-Level Suspension Bridge",
-        "views": 421010,
+        "views": 428605,
         "image": "assets/photos/popular-youtube-rmniqbdii-m-960.webp",
         "alt": "Thumbnail from the 15-train and 400-metre track setup video",
         "url": "https://www.youtube.com/watch?v=RmNIQbDIi-M",
@@ -211,7 +211,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "400 m Track, Train Elevator, Suspension Bridge & Automation",
-        "views": 235188,
+        "views": 236105,
         "image": "assets/photos/popular-youtube-downk4egv6y-960.webp",
         "alt": "Thumbnail from the 400-metre automated LEGO railway video",
         "url": "https://www.youtube.com/watch?v=dowNK4egV6Y",
@@ -222,7 +222,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "LEGO City Train Crashes #03",
-        "views": 223332,
+        "views": 223950,
         "image": "assets/photos/popular-youtube-2slqxb5egvo-960.webp",
         "alt": "Thumbnail from LEGO City Train Crashes number three",
         "url": "https://www.youtube.com/watch?v=2slQXb5EGVo",
@@ -233,7 +233,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "LEGO City Train Crashes #02",
-        "views": 141001,
+        "views": 141218,
         "image": "assets/photos/popular-youtube-fioezxcv-cm-960.webp",
         "alt": "Thumbnail from LEGO City Train Crashes number two",
         "url": "https://www.youtube.com/watch?v=fIOEzxcv-cM",
@@ -244,7 +244,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "LEGO City Train Crashes #04",
-        "views": 135692,
+        "views": 136661,
         "image": "assets/photos/popular-youtube-fhl549llpn0-960.webp",
         "alt": "Thumbnail from LEGO City Train Crashes number four",
         "url": "https://www.youtube.com/watch?v=fHL549lLpn0",
@@ -266,7 +266,7 @@
         "icon": "youtube",
         "format": "video",
         "title": "LEGO Train Crash Compilation #05 | Massive Crashes with up to 8 Trains",
-        "views": 109525,
+        "views": 110526,
         "image": "assets/photos/popular-youtube-gm21nvfa4dw-960.webp",
         "alt": "Preview image from LEGO Train Crash Compilation #05 | Massive Crashes with up to 8 Trains",
         "url": "https://www.youtube.com/watch?v=Gm21NvFA4Dw",
@@ -275,13 +275,13 @@
       {
         "platform": "YouTube",
         "icon": "youtube",
-        "id": "6I8Wf-ZTa8M",
         "format": "video",
         "title": "22 Trains on 450m of Track | LEGO Train Track Setup #07",
-        "views": 34155,
-        "url": "https://www.youtube.com/watch?v=6I8Wf-ZTa8M",
+        "views": 34958,
         "image": "assets/photos/popular-youtube-6i8wf-zta8m-960.webp",
-        "alt": "Preview image from 22 Trains on 450m of Track | LEGO Train Track Setup #07"
+        "alt": "Preview image from 22 Trains on 450m of Track | LEGO Train Track Setup #07",
+        "url": "https://www.youtube.com/watch?v=6I8Wf-ZTa8M",
+        "id": "6I8Wf-ZTa8M"
       }
     ],
     "reels": [
@@ -301,7 +301,7 @@
         "icon": "youtube",
         "format": "reel",
         "title": "LEGO Train drives on a Gigantic Suspension Bridge",
-        "views": 647281,
+        "views": 647305,
         "image": "assets/photos/popular-youtube-qwwf9u0q5ek-960.webp",
         "alt": "Preview image from LEGO Train drives on a Gigantic Suspension Bridge",
         "url": "https://www.youtube.com/watch?v=QWWF9u0q5Ek",
@@ -325,7 +325,7 @@
         "icon": "youtube",
         "format": "reel",
         "title": "That Was Not Planned",
-        "views": 362138,
+        "views": 362209,
         "image": "assets/photos/popular-youtube-pyrkogbojpw-960.webp",
         "alt": "Thumbnail from the LEGO train crash short That Was Not Planned",
         "url": "https://www.youtube.com/watch?v=PyRkOgBOJPw",
@@ -382,24 +382,13 @@
       {
         "platform": "YouTube",
         "icon": "youtube",
-        "id": "ZPg6x5Rr62g",
         "format": "reel",
         "title": "Haters Will Say It Was Intentional",
-        "views": 40875,
-        "url": "https://www.youtube.com/watch?v=ZPg6x5Rr62g",
+        "views": 40944,
         "image": "assets/photos/popular-youtube-zpg6x5rr62g-960.webp",
-        "alt": "Preview image from Haters Will Say It Was Intentional"
-      },
-      {
-        "platform": "YouTube",
-        "icon": "youtube",
-        "id": "PnB4vA-SATY",
-        "format": "reel",
-        "title": "Long LEGO Trains drive through a Gigantic LEGO Train Track Setup",
-        "views": 32428,
-        "url": "https://www.youtube.com/watch?v=PnB4vA-SATY",
-        "image": "assets/photos/popular-youtube-pnb4va-saty-960.webp",
-        "alt": "Preview image from Long LEGO Trains drive through a Gigantic LEGO Train Track Setup"
+        "alt": "Preview image from Haters Will Say It Was Intentional",
+        "url": "https://www.youtube.com/watch?v=ZPg6x5Rr62g",
+        "id": "ZPg6x5Rr62g"
       }
     ]
   }
